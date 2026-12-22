@@ -1,0 +1,44 @@
+{
+  "benchmark": "Official BFCL v3 Multi-Turn Base (200 tasks, full 8-domain tool catalog)",
+  "num_tasks": 200,
+  "num_tool_turns": 742,
+  "catalog_size": 129,
+  "full_schema_chars": 67384,
+  "results": [
+    {
+      "top_k": 8,
+      "tool_recall": 0.6995,
+      "turn_all_tools_recalled": 0.6496,
+      "avg_schema_chars": 4960.5,
+      "schema_size_reduction": 0.9264
+    },
+    {
+      "top_k": 12,
+      "tool_recall": 0.788,
+      "turn_all_tools_recalled": 0.7561,
+      "avg_schema_chars": 7416.1,
+      "schema_size_reduction": 0.8899
+    },
+    {
+      "top_k": 16,
+      "tool_recall": 0.8309,
+      "turn_all_tools_recalled": 0.7992,
+      "avg_schema_chars": 9774.9,
+      "schema_size_reduction": 0.8549
+    },
+    {
+      "top_k": 24,
+      "tool_recall": 0.8801,
+      "turn_all_tools_recalled": 0.8558,
+      "avg_schema_chars": 14346.8,
+      "schema_size_reduction": 0.7871
+    },
+    {
+      "top_k": 32,
+      "tool_recall": 0.9043,
+      "turn_all_tools_recalled": 0.8854,
+      "avg_schema_chars": 18762.7,
+      "schema_size_reduction": 0.7216
+    }
+  ]
+}
